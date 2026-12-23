@@ -1,239 +1,178 @@
+<!-- Nlamson04 | GitHub Profile | Creative Developer -->
+
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111F,50:12344A,100:1C849C&height=130&section=header" alt="" />
 
-<!-- Header Wave Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:07131D,55:0B2A42,100:1A6B8A&height=230&section=header&text=Nguyen%20Lam%20Son&fontSize=54&fontColor=56D4FF&animation=fadeIn&fontAlignY=38&desc=3D%20Web%20%E2%80%A2%20Creative%20Developer%20%E2%80%A2%20Full-stack%20%26%20AI&descAlignY=58&descSize=17&descColor=E6EDF3" alt="Header Banner" />
+  <h1>Nguyễn Lam Sơn</h1>
+  <p><b>CREATIVE 3D WEB DEVELOPER &nbsp;·&nbsp; FULL-STACK DEVELOPMENT</b></p>
+  <p>IT Student @ TNUT · Thai Nguyen, Vietnam</p>
 
-<!-- Animated Typing Tagline -->
-<a href="https://nlamson1301.id.vn">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=56D4FF&center=true&vCenter=true&width=760&lines=Creative+3D+Web+%26+WebGL%2FGLSL+Scrollytelling;Three.js+%E2%80%A2+React+Three+Fiber+%E2%80%A2+GSAP+%E2%80%A2+Lenis;Full-stack+Systems+%E2%80%A2+Docker+%E2%80%A2+Nginx+%E2%80%A2+AI%2FML;IT+Student+%40+TNUT+(K58KTPM)+%E2%80%A2+Thai+Nguyen%2C+VN" alt="Typing Tagline" />
-</a>
+  <a href="https://github.com/Nlamson04">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1100&color=36B6D5&center=true&vCenter=true&width=620&height=48&lines=Code+meets+design.;Motion+meets+storytelling.;From+3D+assets+to+interactive+web.;Always+learning%2C+always+building." alt="Code meets design. Motion meets storytelling. Always learning, always building." />
+  </a>
 
-<br />
+  <p>
+    <a href="https://nlamson1301.id.vn"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-12627A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://cv.nlamson1301.id.vn"><img src="https://img.shields.io/badge/3D%20CV-Explore-12627A?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Interactive CV" /></a>
+    <a href="mailto:nguyenlamson1304@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Get%20in%20touch-12627A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
 
-<!-- Quick Action Links & Profile Views -->
-<p>
-  <a href="https://nlamson1301.id.vn"><img src="https://img.shields.io/badge/Portfolio-nlamson1301.id.vn-07131D?style=for-the-badge&logo=vercel&logoColor=56D4FF" alt="Portfolio" /></a>
-  <a href="https://cv.nlamson1301.id.vn"><img src="https://img.shields.io/badge/Live%20CV-cv.nlamson1301.id.vn-0E2F44?style=for-the-badge&logo=googlechrome&logoColor=56D4FF" alt="Live CV" /></a>
-  <a href="mailto:nguyenlamson1304@gmail.com"><img src="https://img.shields.io/badge/Email-nguyenlamson1304%40gmail.com-07131D?style=for-the-badge&logo=gmail&logoColor=56D4FF" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Nlamson04&style=for-the-badge&color=0E2F44&labelColor=07131D&label=VIEWS" alt="Profile Views" />
-</p>
-
-<sub>Thai Nguyen, Vietnam &nbsp;•&nbsp; Open to creative web, 3D interactive & full-stack collaborations</sub>
-
+  <p><i>Building digital experiences at the intersection of code, design, motion and 3D.</i></p>
+  <sub><a href="https://nlamson1301.id.vn">Portfolio</a> · <a href="https://cv.nlamson1301.id.vn">CV</a> · <a href="https://github.com/Nlamson04?tab=repositories">Repositories</a> · <a href="mailto:nguyenlamson1304@gmail.com">Contact</a></sub>
 </div>
 
-<br />
+---
 
-## `01` Blueprint Profile
+## 01 / About me
+
+Hi! I'm **Lam Son**, an IT student at Thai Nguyen University of Technology (TNUT), class K58KTPM. I enjoy turning ideas into interactive digital experiences, from cinematic 3D websites and scroll-driven stories to full-stack applications and data-driven experiments.
+
+My goal is to build experiences that feel expressive without sacrificing usability, maintainability or performance.
+
+*Mình yêu thích lập trình sáng tạo, đồ họa 3D và chuyển động trên web; đồng thời học hỏi về kiến trúc full-stack, dữ liệu và AI để đưa ý tưởng thành sản phẩm thực tế.*
 
 ```ts
 const lamSon = {
-  role: "IT Student • Creative 3D Web & Full-stack Developer",
-  education: "Thai Nguyen University of Technology (TNUT) — K58KTPM",
-  location: "Thai Nguyen, Vietnam",
-  domains: ["[https://nlamson1301.id.vn](https://nlamson1301.id.vn)", "[https://cv.nlamson1301.id.vn](https://cv.nlamson1301.id.vn)"],
-  focus: [
-    "Interactive 3D Web & Scrollytelling (WebGL / GLSL / WebGPU)",
-    "Full-stack Web Applications & Containerized Architectures",
-    "AI / ML, Data Science & AI-Assisted Coding Workflows",
-  ],
-  currentlyBuilding: [
-    "Bilingual (VI/EN) 3D Personal CV with hover wireframe blueprint reveal",
-    "12-chapter dark fantasy 3D scrollytelling experience",
-    "Interactive 3D AI Coding Books showcase",
-  ],
+  username: "Nlamson04",
+  education: "TNUT · K58KTPM",
+  focus: ["Creative Development", "Interactive 3D Web", "Full-stack"],
+  exploring: ["WebGPU", "GLSL", "AI Agents", "Data Science"],
+  approach: ["Design", "Prototype", "Build", "Test", "Refine"],
 };
 ```
 
-<br />
+## 02 / Selected work
 
-## `02` Core Capabilities
+### 01 — [Profile-CV](https://github.com/Nlamson04/Profile-CV)
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🧊 3D Web, Shaders & Motion</h3>
-Xây dựng trải nghiệm web tương tác chiều sâu bằng <b>Three.js</b>, <b>React Three Fiber</b>, custom <b>WebGL/GLSL</b> shaders, <b>GSAP</b>, <b>Lenis</b>, <b>Spline</b> và asset từ <b>Blender 5.3</b>.
-</td>
-<td width="50%" valign="top">
-<h3>⚙️ Full-stack & Databases</h3>
-Phát triển frontend/backend với <b>TypeScript</b>, <b>React / Next.js</b>, <b>Node.js</b>, <b>Python</b>, <b>Java</b> cùng cơ sở dữ liệu <b>MySQL</b> và <b>SQL Server (SSMS)</b>.
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🐳 Container & Deployment</h3>
-Đóng gói và triển khai hệ thống qua <b>Docker / Compose</b>, <b>Nginx</b>, <b>Node-RED</b>, <b>GitHub → Vercel</b> và định tuyến tên miền/tunnel với <b>Cloudflare</b>.
-</td>
-<td width="50%" valign="top">
-<h3>🤖 AI, Data & Agent Workflow</h3>
-Thực hành <b>AI/ML</b>, <b>Data Science</b> (Jupyter) và tối ưu quy trình lập trình cùng <b>Blender MCP</b>, <b>n8n</b>, <b>Cursor</b>, <b>OpenAI Codex</b>, <b>Claude Code</b> & <b>Gemini</b>.
-</td>
-</tr>
-</table>
+**Bilingual CV & interactive 3D portfolio**
 
-<br />
+A Vietnamese–English portfolio with a conventional CV and a scroll-driven 3D experience. Visitors can explore projects, choose a language and download a matching PDF CV. Reduced-motion support and a WebGL fallback provide alternative ways to access the content.
 
-## `03` Tech Stack
+`Next.js` · `React` · `TypeScript` · `Three.js` · `React Three Fiber` · `GSAP` · `Lenis`
 
-**3D, Graphics & Creative Design**
-<p>
-  <img src="https://img.shields.io/badge/Three.js-07131D?style=for-the-badge&logo=threedotjs&logoColor=56D4FF" alt="Three.js" />
-  <img src="https://img.shields.io/badge/React%20Three%20Fiber-07131D?style=for-the-badge&logo=react&logoColor=56D4FF" alt="React Three Fiber" />
-  <img src="https://img.shields.io/badge/WebGL%20%2F%20GLSL-07131D?style=for-the-badge&logo=webgl&logoColor=56D4FF" alt="WebGL" />
-  <img src="https://img.shields.io/badge/GSAP-07131D?style=for-the-badge&logo=greensock&logoColor=56D4FF" alt="GSAP" />
-  <img src="https://img.shields.io/badge/Lenis-07131D?style=for-the-badge&color=0E2F44" alt="Lenis" />
-  <img src="https://img.shields.io/badge/Spline-07131D?style=for-the-badge&color=0E2F44" alt="Spline" />
-  <img src="https://img.shields.io/badge/Blender-07131D?style=for-the-badge&logo=blender&logoColor=56D4FF" alt="Blender" />
-  <img src="https://img.shields.io/badge/Figma-07131D?style=for-the-badge&logo=figma&logoColor=56D4FF" alt="Figma" />
-  <img src="https://img.shields.io/badge/Framer-07131D?style=for-the-badge&logo=framer&logoColor=56D4FF" alt="Framer" />
-</p>
+[Explore live CV](https://cv.nlamson1301.id.vn) · [Vercel deployment](https://profile-cv-sandy.vercel.app) · [Source code](https://github.com/Nlamson04/Profile-CV)
 
-**Frontend & Mobile**
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-07131D?style=for-the-badge&logo=typescript&logoColor=56D4FF" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-07131D?style=for-the-badge&logo=javascript&logoColor=56D4FF" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-07131D?style=for-the-badge&logo=react&logoColor=56D4FF" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-07131D?style=for-the-badge&logo=nextdotjs&logoColor=56D4FF" alt="Next.js" />
-  <img src="https://img.shields.io/badge/HTML5-07131D?style=for-the-badge&logo=html5&logoColor=56D4FF" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-07131D?style=for-the-badge&logo=css3&logoColor=56D4FF" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Android%20Studio-07131D?style=for-the-badge&logo=androidstudio&logoColor=56D4FF" alt="Android Studio" />
-</p>
+### 02 — [Christmas with You 2026](https://github.com/Nlamson04/ChismatWhichYou_3D-Gsap)
 
-**Backend, Database & Data Science**
-<p>
-  <img src="https://img.shields.io/badge/Python-07131D?style=for-the-badge&logo=python&logoColor=56D4FF" alt="Python" />
-  <img src="https://img.shields.io/badge/Node.js-07131D?style=for-the-badge&logo=nodedotjs&logoColor=56D4FF" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Java-07131D?style=for-the-badge&logo=openjdk&logoColor=56D4FF" alt="Java" />
-  <img src="https://img.shields.io/badge/MySQL-07131D?style=for-the-badge&logo=mysql&logoColor=56D4FF" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQL%20Server-07131D?style=for-the-badge&color=0E2F44" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/Jupyter-07131D?style=for-the-badge&logo=jupyter&logoColor=56D4FF" alt="Jupyter" />
-</p>
+**Cinematic 3D storytelling & interactive holiday experience**
 
-**DevOps, Automation & Infrastructure**
-<p>
-  <img src="https://img.shields.io/badge/Docker-07131D?style=for-the-badge&logo=docker&logoColor=56D4FF" alt="Docker" />
-  <img src="https://img.shields.io/badge/Nginx-07131D?style=for-the-badge&logo=nginx&logoColor=56D4FF" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Node--RED-07131D?style=for-the-badge&logo=nodered&logoColor=56D4FF" alt="Node-RED" />
-  <img src="https://img.shields.io/badge/n8n-07131D?style=for-the-badge&logo=n8n&logoColor=56D4FF" alt="n8n" />
-  <img src="https://img.shields.io/badge/Cloudflare-07131D?style=for-the-badge&logo=cloudflare&logoColor=56D4FF" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Vercel-07131D?style=for-the-badge&logo=vercel&logoColor=56D4FF" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Git-07131D?style=for-the-badge&logo=git&logoColor=56D4FF" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-07131D?style=for-the-badge&logo=github&logoColor=56D4FF" alt="GitHub" />
-</p>
+A festive journey through a snow-covered village, interactive scenes, an animated gift and a customizable postcard. The project brings Blender-created GLB assets into a Three.js world, combining scroll animation, audio controls, responsive interaction and browser testing.
 
-**AI Coding Ecosystem**
-<p>
-  <img src="https://img.shields.io/badge/Cursor-0E2F44?style=for-the-badge&labelColor=07131D" alt="Cursor" />
-  <img src="https://img.shields.io/badge/OpenAI%20Codex-0E2F44?style=for-the-badge&labelColor=07131D" alt="OpenAI Codex" />
-  <img src="https://img.shields.io/badge/Claude%20Code-0E2F44?style=for-the-badge&labelColor=07131D" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/Gemini-0E2F44?style=for-the-badge&labelColor=07131D" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Blender%20MCP-0E2F44?style=for-the-badge&labelColor=07131D" alt="Blender MCP" />
-</p>
+`TypeScript` · `Three.js` · `GSAP` · `Lenis` · `Vite` · `Blender` · `Playwright`
 
-<br />
+[Source code](https://github.com/Nlamson04/ChismatWhichYou_3D-Gsap) · [Project documentation](https://github.com/Nlamson04/ChismatWhichYou_3D-Gsap#readme)
 
-## `04` Featured Projects
+### 03 — [TMDB 5000 · Movie Analytics & Recommendation](https://github.com/Nlamson04/BaiTapTieuLuan_KhoaHocDuLieu)
 
-### Public Repositories
+**Data science & machine learning coursework**
 
-<table>
-<tr>
-<th align="left">Repository</th>
-<th align="left">Mô tả</th>
-<th align="left">Stack</th>
-<th align="center">Link</th>
-</tr>
-<tr>
-<td><b>Profile-CV</b></td>
-<td>Website CV/Portfolio 3D song ngữ (Việt - Anh) với hiệu ứng hover blueprint wireframe reveal trên ảnh chân dung.</td>
-<td>TypeScript • Three.js • GSAP • Lenis</td>
-<td align="center"><a href="https://github.com/Nlamson04/Profile-CV">Repo</a> &nbsp;|&nbsp; <a href="https://cv.nlamson1301.id.vn">Live</a></td>
-</tr>
-<tr>
-<td><b>ChismatWhichYou_3D-Gsap</b></td>
-<td>Trải nghiệm web 3D tương tác chủ đề Giáng sinh tích hợp hiệu ứng chuyển động cuộn mượt.</td>
-<td>TypeScript • 3D Web • GSAP</td>
-<td align="center"><a href="https://github.com/Nlamson04/ChismatWhichYou_3D-Gsap">Repo</a></td>
-</tr>
-<tr>
-<td><b>BaiTapTieuLuan_KhoaHocDuLieu</b></td>
-<td>Tổng hợp notebook bài tập và tiểu luận môn Khoa học Dữ liệu.</td>
-<td>Python • Jupyter Notebook</td>
-<td align="center"><a href="https://github.com/Nlamson04/BaiTapTieuLuan_KhoaHocDuLieu">Repo</a></td>
-</tr>
-<tr>
-<td><b>TongHopBtapGitHub</b></td>
-<td>Kho lưu trữ bài tập thực hành và quản lý phiên bản Git / GitHub trong quá trình học tập.</td>
-<td>Git • GitHub</td>
-<td align="center"><a href="https://github.com/Nlamson04/TongHopBtapGitHub">Repo</a></td>
-</tr>
-</table>
+A movie analysis project combining data preparation, exploratory analysis, K-means clustering and a content-based recommender. TF-IDF and cosine similarity are used to find related movies from their textual features.
+
+`Python` · `Jupyter` · `pandas` · `NumPy` · `scikit-learn` · `Matplotlib` · `Seaborn`
+
+[Notebook & report](https://github.com/Nlamson04/BaiTapTieuLuan_KhoaHocDuLieu) · [Video demo](https://www.youtube.com/watch?v=1RaNPiNNFHA)
 
 <details>
-<summary><b>🔬 3D Lab & Prototypes (Đang phát triển / Bản thử nghiệm cục bộ)</b></summary>
+  <summary><b>More academic work</b></summary>
 
-<br />
-
-| Dự án | Điểm nhấn kỹ thuật | Stack chính |
-| :--- | :--- | :--- |
-| **Dark Fantasy 3D Scrollytelling (12 Chapters)** | Thế giới 3D liền mạch theo cuộn trang kết hợp mô hình từ Blender MCP | Blender 5.3.1 • Three.js • Spline • Lenis • Figma • Framer |
-| **Interactive 3D AI Books Showcase** | 4 cuốn sách 3D đại diện cho Cursor, Codex, Claude Code và Gemini | Blender MCP • Three.js • Lenis • Spline |
-| **Spider-Man 3D Halftone Prototype** | Web scrollytelling phong cách truyện tranh với shader halftone tùy biến | React Three Fiber • GLSL • GSAP • Lenis |
-| **Red Magic 12 Pro Thermal Simulation** | Mô phỏng tương tác tải CPU, tản nhiệt lỏng, quạt turbo 25,500 RPM & hiệu ứng quá nhiệt | Interactive Web • Real-time UI |
-| **WebRewverOto (Porsche 3D Architecture)** | Kiến trúc web 3D đóng gói bằng container với reverse proxy & luồng dữ liệu | Next.js • WebGPU • Docker • Nginx • Node-RED • MySQL |
+  - [TongHopBtapGitHub](https://github.com/Nlamson04/TongHopBtapGitHub) — a collection of coursework in open-source application development, including Git/GitHub practice and linked assignments.
 
 </details>
 
-<details>
-<summary><b>🛠️ Xem quy trình Build & Deploy mình đang dùng</b></summary>
+## 03 / Technology toolkit
 
-<br />
+### Creative development & 3D
+
+<p>
+  <img src="https://skillicons.dev/icons?i=threejs,blender,webgl,figma&theme=dark" alt="Three.js, Blender, WebGL, Figma" />
+  <img src="https://img.shields.io/badge/GSAP-0E2434?style=for-the-badge&logo=gsap&logoColor=88CE02" alt="GSAP" />
+  <img src="https://img.shields.io/badge/Lenis-0E2434?style=for-the-badge&logoColor=white" alt="Lenis" />
+</p>
+
+Three.js · React Three Fiber · WebGL · GLSL · GSAP / ScrollTrigger · Lenis · Blender / GLB · Spline · Figma
+
+### Frontend & application development
+
+<p><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Vite, Node.js" /></p>
+
+TypeScript · JavaScript · React · Next.js · Tailwind CSS · Vite · Node.js
+
+### Backend, databases & data science
+
+<p><img src="https://skillicons.dev/icons?i=python,java,mysql&theme=dark" alt="Python, Java, MySQL" /></p>
+
+Python · Java · MySQL · SQL Server · Jupyter Notebook · pandas · NumPy · scikit-learn
+
+### Infrastructure & development workflow
+
+<p><img src="https://skillicons.dev/icons?i=git,github,docker,nginx,vercel,cloudflare&theme=dark" alt="Git, GitHub, Docker, Nginx, Vercel, Cloudflare" /></p>
+
+Git / GitHub · Docker Compose · Nginx · Vercel · Cloudflare · Node-RED · Playwright
+
+### AI-assisted development & automation
+
+`OpenAI Codex` · `Claude Code` · `Cursor` · `Gemini` · `Blender MCP` · `n8n`
+
+I explore AI-assisted workflows for ideation, prototyping, coding, asset production, testing and debugging, while keeping human review and verification part of the development process.
+
+## 04 / Creative lab
+
+Experiments and concepts from my personal development lab. These are works in progress or local prototypes, not necessarily published repositories.
+
+| Experiment | Exploration |
+| :--- | :--- |
+| **Dark Fantasy — 12 Chapters** | Scroll-driven storytelling across a connected 3D world. |
+| **Interactive AI Books** | An interactive 3D showcase inspired by AI coding tools. |
+| **Spider-Man Halftone** | Comic-inspired graphics, custom GLSL and motion. |
+| **Thermal Simulation** | Interactive device cooling and real-time UI visualization. |
+| **Automotive 3D Architecture** | WebGPU exploration and a containerized web architecture. |
+
+## 05 / How I build
 
 ```mermaid
-flowchart LR
-    A[Blender MCP & 3D Assets] --> B[TypeScript / Three.js / Next.js]
-    B --> C[GitHub Desktop]
-    C --> D[GitHub - Nlamson04]
-    D --> E[Vercel Auto Deploy]
-    E --> F[Cloudflare DNS / nlamson1301.id.vn]
+flowchart TD
+    A[Idea and art direction] --> B[Figma and Blender assets]
+    B --> C[Three.js and TypeScript]
+    C --> D[GSAP and Lenis motion]
+    D --> E[Build and browser QA]
+    E --> F[GitHub and Vercel]
+    F --> G[Cloudflare and deployment]
 ```
 
-</details>
+My approach: establish a visual direction, prototype interactions, implement the experience, check accessibility and performance, then iterate.
 
-<br />
+## 06 / GitHub activity
 
-## `05` GitHub Analytics
-
+<!-- Dynamic cards are optional. They rely on third-party image services. -->
 <div align="center">
-
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=Nlamson04&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=07131D&title_color=56D4FF&icon_color=56D4FF&text_color=E6EDF3&ring_color=56D4FF" alt="GitHub Stats" />
-<img height="168" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nlamson04&layout=compact&langs_count=8&hide_border=true&bg_color=07131D&title_color=56D4FF&text_color=E6EDF3" alt="Top Languages" />
-
-<br /><br />
-
-<img src="https://streak-stats.demolab.com/?user=Nlamson04&hide_border=true&background=07131D&stroke=16324A&ring=56D4FF&fire=56D4FF&currStreakLabel=56D4FF&sideLabels=AEEBFF&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak" />
-
-<br /><br />
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nlamson04&bg_color=07131D&color=AEEBFF&line=56D4FF&point=FFFFFF&area=true&area_color=16324A&hide_border=true&radius=8" alt="Contribution Activity Graph" />
-
+  <a href="https://github.com/Nlamson04">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nlamson04&show_icons=true&hide_border=true&bg_color=08111F&title_color=57D8F2&icon_color=57D8F2&text_color=E6EDF3" alt="Public GitHub statistics" />
+  </a>
+  <a href="https://github.com/Nlamson04?tab=repositories">
+    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nlamson04&layout=compact&langs_count=6&hide_border=true&bg_color=08111F&title_color=57D8F2&text_color=E6EDF3" alt="Most-used languages in public repositories" />
+  </a>
+  <br />
+  <a href="https://github.com/Nlamson04">
+    <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nlamson04&bg_color=08111F&color=9CC9D9&line=57D8F2&point=FFFFFF&area=true&area_color=12344A&hide_border=true&radius=8" alt="GitHub contribution activity graph" />
+  </a>
 </div>
 
-<br />
+<sub>Language statistics reflect public repository composition, not skill proficiency. Live cards may be temporarily unavailable; see my <a href="https://github.com/Nlamson04">GitHub profile</a> for native activity information.</sub>
 
-## `06` Connect With Me
+## 07 / Let's connect
+
+I'm interested in connecting with people who enjoy creative web development, interactive 3D, full-stack engineering and AI-assisted workflows.
 
 <div align="center">
+  <a href="https://nlamson1301.id.vn">Personal website</a> &nbsp;·&nbsp;
+  <a href="https://cv.nlamson1301.id.vn">CV & Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Nlamson04">GitHub</a> &nbsp;·&nbsp;
+  <a href="mailto:nguyenlamson1304@gmail.com">Email me</a>
 
-<a href="https://nlamson1301.id.vn"><img src="https://img.shields.io/badge/Website-nlamson1301.id.vn-07131D?style=for-the-badge&logo=vercel&logoColor=56D4FF" alt="Website" /></a>
-<a href="https://cv.nlamson1301.id.vn"><img src="https://img.shields.io/badge/CV-cv.nlamson1301.id.vn-07131D?style=for-the-badge&logo=googlechrome&logoColor=56D4FF" alt="CV" /></a>
-<a href="mailto:nguyenlamson1304@gmail.com"><img src="https://img.shields.io/badge/Gmail-nguyenlamson1304%40gmail.com-07131D?style=for-the-badge&logo=gmail&logoColor=56D4FF" alt="Gmail" /></a>
-
-<br /><br />
-
-<sub>Built with care by <b>Nguyễn Lam Sơn</b> • Always exploring WebGL, 3D storytelling & clean architectures.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A6B8A,55:0B2A42,100:07131D&height=110&section=footer" alt="Footer Banner" />
-
+  <br /><br />
+  <b>Stay curious. Build with purpose. Keep creating.</b>
+  <br />
+  <sub>Nguyễn Lam Sơn · Made in Vietnam</sub>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:08111F,50:12344A,100:1C849C&height=100&section=footer" alt="" />
 </div>
