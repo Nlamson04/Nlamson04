@@ -12,13 +12,12 @@
   </a>
 
   <p>
-    <a href="https://nlamson1301.id.vn"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-12627A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-    <a href="https://cv.nlamson1301.id.vn"><img src="https://img.shields.io/badge/3D%20CV-Explore-12627A?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Interactive CV" /></a>
+    <a href="https://nlamson04.vercel.app/"><img src="https://img.shields.io/badge/3D%20CV-Explore-12627A?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Interactive CV" /></a>
     <a href="mailto:nguyenlamson1304@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Get%20in%20touch-12627A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 
   <p><i>Building digital experiences at the intersection of code, design, motion and 3D.</i></p>
-  <sub><a href="https://nlamson1301.id.vn">Portfolio</a> · <a href="https://cv.nlamson1301.id.vn">CV</a> · <a href="https://github.com/Nlamson04?tab=repositories">Repositories</a> · <a href="mailto:nguyenlamson1304@gmail.com">Contact</a></sub>
+  <sub><a href="https://nlamson04.vercel.app/">CV</a> · <a href="https://github.com/Nlamson04?tab=repositories">Repositories</a> · <a href="mailto:nguyenlamson1304@gmail.com">Contact</a></sub>
 </div>
 
 ---
@@ -45,13 +44,13 @@ const lamSon = {
 
 ### 01 — [Profile-CV](https://github.com/Nlamson04/Profile-CV)
 
-**Bilingual CV & interactive 3D portfolio**
+**Bilingual CV & interactive 3D experience**
 
-A Vietnamese–English portfolio with a conventional CV and a scroll-driven 3D experience. Visitors can explore projects, choose a language and download a matching PDF CV. Reduced-motion support and a WebGL fallback provide alternative ways to access the content.
+A Vietnamese–English CV website with a conventional CV and a scroll-driven 3D experience. Visitors can explore projects, choose a language and download a matching PDF CV. Reduced-motion support and a WebGL fallback provide alternative ways to access the content.
 
 `Next.js` · `React` · `TypeScript` · `Three.js` · `React Three Fiber` · `GSAP` · `Lenis`
 
-[Explore live CV](https://cv.nlamson1301.id.vn) · [Vercel deployment](https://profile-cv-sandy.vercel.app) · [Source code](https://github.com/Nlamson04/Profile-CV)
+[Explore live CV](https://nlamson04.vercel.app/) · [Source code](https://github.com/Nlamson04/Profile-CV)
 
 ### 02 — [Christmas with You 2026](https://github.com/Nlamson04/ChismatWhichYou_3D-Gsap)
 
@@ -165,8 +164,7 @@ My approach: establish a visual direction, prototype interactions, implement the
 I'm interested in connecting with people who enjoy creative web development, interactive 3D, full-stack engineering and AI-assisted workflows.
 
 <div align="center">
-  <a href="https://nlamson1301.id.vn">Personal website</a> &nbsp;·&nbsp;
-  <a href="https://cv.nlamson1301.id.vn">CV & Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://nlamson04.vercel.app/">Interactive CV</a> &nbsp;·&nbsp;
   <a href="https://github.com/Nlamson04">GitHub</a> &nbsp;·&nbsp;
   <a href="mailto:nguyenlamson1304@gmail.com">Email me</a>
 
