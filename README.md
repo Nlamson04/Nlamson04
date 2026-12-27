@@ -1,41 +1,44 @@
-<img src="./assets/lam-son.png" width="100%" alt="Nguyễn Lam Sơn · Creative 3D Web &amp; Full-stack Developer · Thái Nguyên, Việt Nam">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/lam-son.png">
+  <img src="./assets/lam-son.svg" width="100%" alt="Nguyễn Lam Sơn · Creative 3D Web &amp; Full-stack Developer · Thái Nguyên, Vietnam">
+</picture>
 
 <p align="center">
-  <strong>Tiếng Việt</strong> &nbsp;·&nbsp; <a href="https://github.com/Nlamson04/Nlamson04/blob/main/README.en.md">English</a>
+  <strong>English</strong> &nbsp;·&nbsp; <a href="https://github.com/Nlamson04/Nlamson04/blob/main/README.vi.md">Tiếng Việt</a>
   &nbsp;&nbsp; | &nbsp;&nbsp;
-  <a href="https://nlamson04.vercel.app/">CV tương tác</a> &nbsp;·&nbsp; <a href="mailto:nguyenlamson1304@gmail.com">Email</a>
+  <a href="https://nlamson04.vercel.app/">Interactive CV</a> &nbsp;·&nbsp; <a href="mailto:nguyenlamson1304@gmail.com">Email</a>
 </p>
 
-Chào bạn, mình là **Nguyễn Lam Sơn**, sinh viên **Kỹ thuật phần mềm tại TNUT**. Mình là lập trình viên độc lập, tập trung vào **web 3D tương tác** và **ứng dụng full-stack**.
+Hi, I'm **Nguyễn Lam Sơn**, a **Software Engineering student at TNUT** in Thái Nguyên, Vietnam. I work independently on **interactive 3D websites** and **full-stack applications**.
 
-Mình thích nhất lúc một mô hình tĩnh trong Blender bắt đầu chuyển động theo thao tác cuộn trên trình duyệt. Mình cũng thích tìm hiểu những gì diễn ra phía sau giao diện, từ cách tổ chức dữ liệu đến việc tìm ra vì sao một API phản hồi chậm.
+My favorite moment is seeing a static Blender model move in response to someone scrolling a page. I'm just as curious about what happens behind the interface, from how the data is organized to why an API takes too long to respond.
 
-## <img src="./assets/layers.svg" width="26" alt=""> Công việc và chuyên môn
+## <img src="./assets/layers.svg" width="26" alt=""> What I do
 
-| Lĩnh vực | Công việc mình thực hiện |
+| Area | Hands-on experience |
 | --- | --- |
-| **Web 3D** | Dựng mô hình trong **Blender**, đưa lên web bằng **Three.js** và **React Three Fiber**, điều khiển camera theo thao tác cuộn với **GSAP**. |
-| **Frontend** | Xây dựng giao diện với **TypeScript**, **React** và **Next.js**. Kiểm thử với chuột, bàn phím và cảm ứng. |
-| **Backend** | Viết REST API bằng **Python** và **Flask**, thiết kế bảng và quan hệ dữ liệu trong **MySQL** và **SQL Server**. |
-| **Dữ liệu** | Làm sạch và phân tích dữ liệu với **pandas** và **NumPy**. Thử nghiệm phân cụm và hệ gợi ý với **scikit-learn**. |
-| **Vận hành** | Tự vận hành dịch vụ với **Docker Compose**, **Nginx** và **Cloudflare**. Kiểm thử trên trình duyệt bằng **Playwright**. |
+| **3D web** | I model in **Blender**, bring assets into the browser with **Three.js** and **React Three Fiber**, and use **GSAP** to tie camera movement to scrolling. |
+| **Frontend** | I build interfaces with **TypeScript**, **React** and **Next.js**, then check how they work with a mouse, keyboard and touchscreen. |
+| **Backend** | I write REST APIs with **Python** and **Flask** and design relational schemas in **MySQL** and **SQL Server**. |
+| **Data** | I clean and analyze data with **pandas** and **NumPy** and experiment with clustering and recommender systems using **scikit-learn**. |
+| **Deployment** | I run my own services using **Docker Compose**, **Nginx** and **Cloudflare** and test browser interactions with **Playwright**. |
 
-## <img src="./assets/book.svg" width="26" alt=""> Học vấn và cách mình tự học
+## <img src="./assets/book.svg" width="26" alt=""> Education and how I learn
 
-**Kỹ thuật phần mềm** · Sinh viên lớp **K58KTPM**<br>
-Trường Đại học Kỹ thuật Công nghiệp – Đại học Thái Nguyên **(TNUT)**
+**Software Engineering student** · Cohort **K58KTPM**<br>
+Thai Nguyen University of Technology **(TNUT)**
 
-**Vì sao hai bộ phim tưởng như chẳng liên quan lại được gợi ý cùng nhau?** Khi học về hệ gợi ý, mình đã lần ngược từ kết quả API trả về đến ma trận độ tương đồng để hiểu phần mô tả và thể loại của từng phim ảnh hưởng đến thứ tự gợi ý ra sao.
+**Why did two seemingly unrelated films end up next to each other?** While studying recommender systems, I traced the API response back to the similarity scores and looked at how each film's description and genre influenced the result.
 
-Đó cũng là cách mình học công nghệ mới. Mình bắt đầu bằng một câu hỏi, đọc tài liệu, dựng một bản thử nhỏ rồi thay đổi từng yếu tố. Mình muốn giải thích được vì sao cách làm đó hiệu quả và khi nào nên chọn cách khác.
+That's how I approach unfamiliar technology. I start with a question, read the documentation, build a small prototype and change one thing at a time. I want to be able to explain why a solution works and when I'd choose a different one.
 
-## <img src="./assets/compass.svg" width="26" alt=""> Điều mình đang theo đuổi
+## <img src="./assets/compass.svg" width="26" alt=""> What I'm learning next
 
-- **Đồ họa thời gian thực** — Mình đang tìm hiểu **WebGPU** và cách viết shader bằng **GLSL** để tạo hiệu ứng mượt hơn trên những thiết bị có cấu hình khác nhau.
-- **AI và tự động hóa** — Mình thử kết hợp **Codex**, **Blender MCP** và **n8n** để giảm công việc lặp lại. Mình đọc lại mã và kiểm tra đầu ra trước khi sử dụng.
+- **Real-time graphics** — I'm exploring **WebGPU** and writing shaders in **GLSL** to learn how to keep effects smooth across devices with different graphics capabilities.
+- **AI and automation** — I'm experimenting with **Codex**, **Blender MCP** and **n8n** to reduce repetitive work. I review the code and test the results before using them.
 
-Mình quan tâm đến các vị trí **IT Generalist**, **Backend Developer** và **Data Engineer**. Mục tiêu của mình là trở thành kỹ sư mà đồng đội có thể tin tưởng giao trọn một tính năng, từ lúc gặp người dùng đến khi vận hành ổn định. Về lâu dài, mình muốn hướng dẫn những bạn mới bắt đầu như mình hôm nay.
+I'm interested in **IT Generalist**, **Backend Developer** and **Data Engineer** roles. I want to become the engineer my teammates can trust with an entire feature, from the first conversation with a user through to keeping it running reliably. Over time, I'd like to mentor people who are just starting out.
 
 ---
 
-Bạn cũng đang tìm hiểu web 3D, dữ liệu hoặc AI? [Mình rất vui được trao đổi với bạn.](mailto:nguyenlamson1304@gmail.com)
+Exploring 3D, data or AI too? [I'd love to hear what you're learning.](mailto:nguyenlamson1304@gmail.com)
