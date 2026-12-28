@@ -28,9 +28,18 @@ My favorite moment is seeing a static Blender model move in response to someone 
 **Software Engineering student** · Cohort **K58KTPM**<br>
 Thai Nguyen University of Technology **(TNUT)**
 
-**Why can a sword swing look convincing but still feel weightless?** While building [FX Designer Studio 2.0](https://github.com/Nlamson04/Studio-Tool), I started looking at the timing between motion, light and sound. In the sample combo, I used the **1.36-second** mark to line up the sword’s pose with the impact flash, sound and camera shake cue.
+**One portal, two experiences.** On a 3D website, you scroll to step through a portal. In a game, it lights up, hums and opens as your character approaches. What I love about building [FX Designer Studio 2.0](https://github.com/Nlamson04/Studio-Tool) is that I can explore both ideas with [the same portal preset](https://github.com/Nlamson04/Studio-Tool/blob/main/examples/arcane-portal.json).
 
-That’s how I learn. I start with what a player feels, step through the animation frame by frame and compare the keyframes in the GLB file with the events in `timeline.json`. My favorite part is turning a small discovery into a tool someone else can experiment with, tune and bring into their own game.
+Studio brings **15 tools** together in a web interface that runs on my own machine.
+
+- **Interactive 3D websites.** I build props, create textures and materials, export animated GLB files and use Three.js to make the camera respond to scrolling or pointer movement.
+- **Game effects and combos.** I create magic rings, sword trails and explosions as transparent PNGs or sprite sheets. In the [sample sword combo](https://github.com/Nlamson04/Studio-Tool/blob/main/docs/SHOWCASE.md), I line up movement, flashes of light, sound and camera shake cues on one timeline.
+- **Sound and cinematics.** I layer sound effects, build music loops, plan camera moves and use Blender and FFmpeg to produce stills and video demos.
+- **AI experiments.** With ComfyUI and compatible models, I can turn a description into an image, animate a still, generate sound or use a reference photo to create a 3D mesh.
+
+**Ten tools work offline** after setup. I can save settings, use the [Codex skill](https://github.com/Nlamson04/Studio-Tool/blob/main/skills/fx-designer-studio/SKILL.md) to generate variations and share the whole asset pack as a ZIP file.
+
+**I learn by giving the same idea different constraints.** On the web, I explore how small I can make the model while preserving detail up close. In a game, I can shift the hum a frame at a time until it catches the exact moment the portal lights up.
 
 ## <img src="./assets/compass.svg" width="26" alt=""> What I'm learning next
 
