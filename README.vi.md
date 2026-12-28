@@ -28,9 +28,9 @@ Mình thích nhất lúc một mô hình tĩnh trong Blender bắt đầu chuy�
 **Kỹ thuật phần mềm** · Sinh viên lớp **K58KTPM**<br>
 Trường Đại học Kỹ thuật Công nghiệp – Đại học Thái Nguyên **(TNUT)**
 
-**Vì sao hai bộ phim tưởng như chẳng liên quan lại được gợi ý cùng nhau?** Khi học về hệ gợi ý, mình đã lần ngược từ kết quả API trả về đến ma trận độ tương đồng để hiểu phần mô tả và thể loại của từng phim ảnh hưởng đến thứ tự gợi ý ra sao.
+**Vì sao một nhát kiếm trông đẹp mắt nhưng vẫn có cảm giác hụt lực?** Khi phát triển [FX Designer Studio 2.0](https://github.com/Nlamson04/Studio-Tool), mình đã tìm câu trả lời ở cách chuyển động, ánh sáng và âm thanh phối hợp với nhau. Trong combo mẫu, mình dùng mốc **1,36 giây** để đồng bộ tư thế của thanh kiếm với ánh chớp, tiếng va chạm và tín hiệu rung camera.
 
-Đó cũng là cách mình học công nghệ mới. Mình bắt đầu bằng một câu hỏi, đọc tài liệu, dựng một bản thử nhỏ rồi thay đổi từng yếu tố. Mình muốn giải thích được vì sao cách làm đó hiệu quả và khi nào nên chọn cách khác.
+Đó cũng là cách mình tự học. Mình bắt đầu từ điều người chơi cảm nhận, rồi lần theo từng khung hình, đối chiếu keyframe trong mô hình GLB với các mốc trong `timeline.json`. Điều mình thích nhất là khi một phát hiện nhỏ trở thành công cụ để người khác tự thử, tinh chỉnh và đưa ý tưởng của họ vào game.
 
 ## <img src="./assets/compass.svg" width="26" alt=""> Điều mình đang theo đuổi
 

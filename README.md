@@ -28,9 +28,9 @@ My favorite moment is seeing a static Blender model move in response to someone 
 **Software Engineering student** · Cohort **K58KTPM**<br>
 Thai Nguyen University of Technology **(TNUT)**
 
-**Why did two seemingly unrelated films end up next to each other?** While studying recommender systems, I traced the API response back to the similarity scores and looked at how each film's description and genre influenced the result.
+**Why can a sword swing look convincing but still feel weightless?** While building [FX Designer Studio 2.0](https://github.com/Nlamson04/Studio-Tool), I started looking at the timing between motion, light and sound. In the sample combo, I used the **1.36-second** mark to line up the sword’s pose with the impact flash, sound and camera shake cue.
 
-That's how I approach unfamiliar technology. I start with a question, read the documentation, build a small prototype and change one thing at a time. I want to be able to explain why a solution works and when I'd choose a different one.
+That’s how I learn. I start with what a player feels, step through the animation frame by frame and compare the keyframes in the GLB file with the events in `timeline.json`. My favorite part is turning a small discovery into a tool someone else can experiment with, tune and bring into their own game.
 
 ## <img src="./assets/compass.svg" width="26" alt=""> What I'm learning next
 
